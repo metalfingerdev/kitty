@@ -1,6 +1,6 @@
 # kitty
 
-One `kitty.conf`: JetBrains Mono (install it yourself outside NixOS), ligatures split under the cursor, and kitty's bundled Symbols Nerd Font Mono as the icon fallback, so no patched font is needed.
+One `kitty.conf`. It uses JetBrains Mono (install it yourself outside NixOS) and splits ligatures under the cursor. Icons fall back to kitty's bundled Symbols Nerd Font Mono, so you don't need a patched font.
 
 Normally deployed as a flake input (`flake = false`) by
 [nixos-dotfiles](https://github.com/metalfingerdev/nixos-dotfiles), which links it read-only to
@@ -8,7 +8,7 @@ Normally deployed as a flake input (`flake = false`) by
 
 ## Without NixOS
 
-Clone it into the XDG config dir, or clone elsewhere and symlink it (or copy the files):
+Clone it into the XDG config dir, or clone it elsewhere and symlink or copy it:
 
 ```sh
 git clone https://github.com/metalfingerdev/kitty.git "${XDG_CONFIG_HOME:-$HOME/.config}/kitty"
